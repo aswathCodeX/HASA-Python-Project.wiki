@@ -1,4 +1,4 @@
-# GUI using python for extrapolation of a Hydrograph
+
 
 ![Ganges](https://github.com/aswathCodeX/HASA-Python-Project/blob/e848dc00f99a90b2eb50cfb2188b3dd7f68eaca4/RiverGanges.png)
 *<sub>The Ganga River in the Himalayas (source: ---).</sub>*
