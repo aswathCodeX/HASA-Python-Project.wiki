@@ -4,4 +4,4 @@ Please Execute the **`gui.py`** script
 
 All the import are mentioned in `config.py`
 
-*Open next page for detailed information*
+*Open [next page](https://github.com/aswathCodeX/HASA-Python-Project/wiki/GUI-using-Python-for-the-Extrapolation-of-a-Hydrograph) for detailed information*
