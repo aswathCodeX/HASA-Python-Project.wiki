@@ -1,1 +1,1 @@
-written by Aswatha Narayana S and Akash J Handique
+written by [Aswatha Narayana S](https://github.com/aswathCodeX) and [Akash Jyoti Handique](https://github.com/AkashJyoti09)
