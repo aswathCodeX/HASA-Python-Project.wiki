@@ -82,7 +82,7 @@ Data is available in `.csv` format
 ## Framework
 Functions and  Custom Classes were created as mentioned in following UML Diagram
 
-![UML Diagram](https://github.com/aswathCodeX/HASA-Python-Project/blob/060c783c3b0d64538795a6dd41a71eb2bcc1440b/UML_Diagram.png)
+![UML Diagram](https://github.com/aswathCodeX/HASA-Python-Project/blob/a82e1c2440b6cd7733845d665459d2e80c452cad/UML_Diagram.png)
 
 ### Brief Overview of the Components
 
