@@ -243,11 +243,13 @@ This script contains all the necessary imports statements of libraries and packa
     from tkinter import ttk
     from tkinter.messagebox import showinfo, showerror
 ```
-> If the above packages are not install on the host computer, please do so to run the code without any hassle.
+> If the above packages are not installed on the host computer, please do so to run the code without any hassle.
 
 ```python
 # gumbel_reduce_data.csv file path
 gumbel_reduce_path = os.path.abspath('') + '/gumbel_reduced/gumbel.csv'
 ```
-> Please specify the Gumbel Reduce data file path here
+> Please specify the Gumbel Reduce data file path here. ***P.S.*** Note that the Gumbel reduce data is only available for an input range of (10-200) *years* and hence make sure that the input data set falls within the range.
+
+___
 
