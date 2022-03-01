@@ -1,5 +1,3 @@
-# GUI using python for extrapolation of a Hydrograph
-
 ![Brahmaputra](https://github.com/aswathCodeX/HASA-Python-Project/blob/060c783c3b0d64538795a6dd41a71eb2bcc1440b/images/RiverBrahmaputra.png)
 *<sub>The Brahmaputra River in Majuli island, Assam, India (source: Akash Jyoti Handique 2019).</sub>*
 
