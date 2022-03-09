@@ -157,7 +157,7 @@ Function takes an argument and index the `gumbel.csv` file to extract the reduce
 
 The argument is the number of years of hydrological data available.
 
-###`get_reduce_std()`
+### `get_reduce_std()`
 takes an argument and index the `gumbel.csv` file to extract to reduce standard deviation.
 
 The argument is the number of years of hydrological data available
